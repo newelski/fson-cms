@@ -1,0 +1,12 @@
+{
+  "name": "fson-cms",
+  "version": "1.0.0",
+  "description": "Flat JSON CMS for managing translation files",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": ["cms", "translation", "json", "i18n"],
+  "author": "",
+  "license": "MIT"
+}
